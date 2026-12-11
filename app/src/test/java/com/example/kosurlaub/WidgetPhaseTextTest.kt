@@ -16,7 +16,7 @@ class WidgetPhaseTextTest {
     }
 
     @Test fun returnDayShowsFlightTime() {
-        assertEquals("Rückflug 19:05 Uhr", WidgetPhaseText.vacationDay(kos(28, 8)))
+        assertEquals("Rückflug 19:40 Uhr", WidgetPhaseText.vacationDay(kos(28, 8)))
     }
 
     @Test fun outsideTripIsNull() = assertNull(WidgetPhaseText.vacationDay(kos(1, 12)))

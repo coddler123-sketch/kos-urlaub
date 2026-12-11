@@ -18,8 +18,8 @@ class TripDataTest {
 
     @Test
     fun `inbound flight uses local airport times`() {
-        assertEquals(millis(2027, 9, 28, 19, 5, "Europe/Athens"), TripData.inbound.departureMillis())
-        assertEquals(millis(2027, 9, 28, 21, 30, "Europe/Berlin"), TripData.inbound.arrivalMillis())
+        assertEquals(millis(2027, 9, 28, 19, 40, "Europe/Athens"), TripData.inbound.departureMillis())
+        assertEquals(millis(2027, 9, 28, 22, 5, "Europe/Berlin"), TripData.inbound.arrivalMillis())
     }
 
     @Test
@@ -37,7 +37,7 @@ class TripDataTest {
             TripData.outbound.summary()
         )
         assertEquals(
-            "Di 28.09.2027 · Kos 19:05 → Hamburg 21:30 (Ortszeit) · Condor DE1641",
+            "Di 28.09.2027 · Kos 19:40 → Hamburg 22:05 (Ortszeit) · Condor DE1641",
             TripData.inbound.summary()
         )
     }

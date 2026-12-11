@@ -50,9 +50,9 @@ object TripData {
         airline = "Condor", number = "DE1641", weekday = "Di",
         year = 2027, month = 9, day = 28,
         fromCity = "Kos", fromAirport = "KGS", fromZone = "Europe/Athens",
-        departHour = 19, departMinute = 5,
+        departHour = 19, departMinute = 40,
         toCity = "Hamburg", toAirport = "HAM", toZone = "Europe/Berlin",
-        arriveHour = 21, arriveMinute = 30
+        arriveHour = 22, arriveMinute = 5
     )
 
     const val CHECKED_BAG_KG = 23

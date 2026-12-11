@@ -20,8 +20,8 @@ class TripPhaseTest {
     fun phaseChangesAtArrivalAndReturnDeparture() {
         assertEquals(TripPhase.BEFORE, TripPhase.of(athens(2027, 9, 13, 10, 19)))
         assertEquals(TripPhase.ON_KOS, TripPhase.of(athens(2027, 9, 13, 10, 20)))
-        assertEquals(TripPhase.ON_KOS, TripPhase.of(athens(2027, 9, 28, 19, 4)))
-        assertEquals(TripPhase.AFTER, TripPhase.of(athens(2027, 9, 28, 19, 5)))
+        assertEquals(TripPhase.ON_KOS, TripPhase.of(athens(2027, 9, 28, 19, 39)))
+        assertEquals(TripPhase.AFTER, TripPhase.of(athens(2027, 9, 28, 19, 40)))
     }
 
     @Test
